@@ -1,0 +1,19 @@
+{
+  "name": "casa-milano-lead-desk",
+  "version": "1.0.0",
+  "description": "Casa Milano lead management & quotation ticketing system",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^4.22.3",
+    "multer": "^2.5.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}

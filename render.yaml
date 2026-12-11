@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: casa-milano-lead-desk
+    runtime: node
+    plan: starter
+    region: singapore
+    buildCommand: npm ci --omit=dev
+    startCommand: node src/server.js
+    healthCheckPath: /index.html
+    disk:
+      name: lead-desk-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 22.13.1
+      - key: DATA_DIR
+        value: /data
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: INTERNAL_DOMAINS
+        value: casamilano.ae,danubegroup.com
+      - key: ADMIN_PASSWORD
+        sync: false
