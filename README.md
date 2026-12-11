@@ -1,6 +1,6 @@
 # Casa Milano Lead Desk
 
-**Live app:** https://iamaffanalikhan.github.io/casa-milano-leads/
+**Live app:** https://iamaffanalikhan.github.io/casamilanolead/
 
 Lead management and quotation ticketing for Casa Milano: logins per employee, lead tickets with stages and history,
 file uploads, follow-up tracking, pipeline board and a manager dashboard.
